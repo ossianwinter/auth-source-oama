@@ -1,0 +1,10 @@
+* auth-source-oama
+auth-source backend for [[https://github.com/pdobsan/oama][oama]].
+
+** Installation
+#+BEGIN_SRC emacs-lisp
+(use-package auth-source-oama
+  :vc (:url "https://github.com/ossianwinter/auth-source-oama.git"
+       :rev :newest)
+  :init (auth-source-oama-enable))
+#+END_SRC
